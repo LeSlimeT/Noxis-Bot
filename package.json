@@ -1,0 +1,22 @@
+{
+  "name": "la-rubis-scantrad-bot",
+  "version": "3.0.0-alpha.12.2",
+  "description": "Bot Discord de gestion des projets La Rubis Scantrad — génération 3.0",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "deploy-commands": "node src/deploy-commands.js",
+    "drive-auth": "node src/drive-auth.js"
+  },
+  "engines": {
+    "node": ">=20.11.0"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "discord.js": "^14.19.3",
+    "googleapis": "^144.0.0",
+    "dotenv": "^16.4.7",
+    "@google-cloud/local-auth": "^3.0.1"
+  }
+}
